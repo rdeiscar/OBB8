@@ -1,8 +1,8 @@
-// Comprueba dist/: textos literales del original, ficheros que existen, límites de Cloudflare y astronomía.
-import fs from 'fs'; import path from 'path'; import * as A from 'astronomy-engine'
+// Comprueba dist/: textos del original ya corregidos, ficheros que existen, límites de Cloudflare y astronomía.
+import fs from 'fs'; import path from 'path'; import * as A from 'astronomy-engine'; import {corrige} from './correcciones.mjs'
 let mal=0; const ok=(c,t)=>{console.log(c?'bien ':'MAL  ',t); if(!c) mal++}
 const txt=s=>s.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/g,' ').replace(/<br>/g,' ').replace(/<\/?(span|em|strong|a|time)\b[^>]*>/g,'').replace(/<[^>]+>/g,'\n').replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&amp;/g,'&').replace(/[ \t\r]+/g,' ')
-const norm=s=>s.replace(/\s+/g,' ').trim(), o=fs.readFileSync('original/live/index.html','utf8'), d=fs.readFileSync('dist/index.html','utf8')
+const norm=s=>s.replace(/\s+/g,' ').trim(), o=corrige(fs.readFileSync('original/live/index.html','utf8')), d=fs.readFileSync('dist/index.html','utf8')
 const nuevo=norm(txt(d)), caps=JSON.parse('['+o.match(/const comoCaptions = \[([\s\S]*?)\];/)[1].trim()+']')
 const bloques=[...o.replace(/<!--[\s\S]*?-->/g,'').matchAll(/<(h1|h2|p|button)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(m=>norm(txt(m[2]))).filter(Boolean)
 const faltan=[...bloques,...caps.map(norm)].filter(t=>!nuevo.includes(t)); ok(!faltan.length,`textos: ${bloques.length} bloques y ${caps.length} pies, faltan ${faltan.length} ${faltan.slice(0,4).join(' | ')}`)

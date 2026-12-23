@@ -5,7 +5,7 @@ https://rdeiscar.github.io/OBB8/
 Web estática. La rama `main` guarda el código; la rama `gh-pages`, la web ya generada (carpeta `dist/`), que es lo que publica GitHub Pages.
 
 - `src/` — estilos (`estilo.css`), interacción (`bb8.js`) y el cielo en WebGL (`cielo.js`).
-- `herramientas/construir.mjs` — genera `dist/index.html`. Los textos se leen de `original/live/index.html`, no están copiados a mano.
+- `herramientas/construir.mjs` — genera `dist/index.html`. Los textos se leen de `original/live/index.html`; las correcciones van en `herramientas/correcciones.mjs`.
 - `herramientas/fotos.py`, `cielo.py`, `portada.py`, `videos.sh`, `estrellas.mjs` — preparan fotos, álbum, escena nocturna, vídeos y catálogo de estrellas.
 - `original/live/index.html` — la página anterior, de donde salen los textos. Sus fotos están en el repositorio `ObservatorioBB8`.
 

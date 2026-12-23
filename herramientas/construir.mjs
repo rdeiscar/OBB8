@@ -1,6 +1,6 @@
-// Genera dist/index.html, estilos y programa. Los textos salen literalmente de original/live/index.html.
-import fs from 'fs'; import {build} from 'esbuild'
-const html=fs.readFileSync('original/live/index.html','utf8').replace(/<!-- Sección Astrofotografía \n[\s\S]*?-->/,''), obra=JSON.parse(fs.readFileSync('herramientas/obra.json')), album=JSON.parse(fs.readFileSync('herramientas/cielo.json'))
+// Genera dist/index.html, estilos y programa. Los textos salen de original/live/index.html, con las correcciones de correcciones.mjs.
+import fs from 'fs'; import {build} from 'esbuild'; import {corrige} from './correcciones.mjs'
+const html=corrige(fs.readFileSync('original/live/index.html','utf8')).replace(/<!-- Sección Astrofotografía \n[\s\S]*?-->/,''), obra=JSON.parse(fs.readFileSync('herramientas/obra.json')), album=JSON.parse(fs.readFileSync('herramientas/cielo.json'))
 const URL_WEB=process.env.URL_WEB||'https://rdeiscar.github.io/OBB8/'
 const sec=id=>{const m=html.match(new RegExp(`<section id="${id}"[\\s\\S]*?</section>`)); if(!m) throw Error('falta '+id); return m[0]}
 const limpia=s=>s.replace(/\s+class="[^"]*"/g,'').replace(/target="_blank"/g,'target="_blank" rel="noopener"').replace(/\s+/g,' ').trim()
