@@ -1,0 +1,17 @@
+{
+  "name": "observatorio-bb8",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node herramientas/construir.mjs",
+    "ver": "python3 -m http.server 4188 --bind 127.0.0.1 --directory dist"
+  },
+  "devDependencies": {
+    "@fontsource-variable/eb-garamond": "^5.3.1",
+    "@fontsource/michroma": "^5.3.1",
+    "@fontsource/pinyon-script": "^5.3.1",
+    "astronomy-engine": "^2.1.19",
+    "d3-celestial": "^0.7.35",
+    "esbuild": "^0.28.2"
+  }
+}

@@ -1,0 +1,1072 @@
+[
+{
+"id": "261101-jupiter",
+"t": "Júpiter",
+"f": "2026-11-01",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade Lightbridge 16″",
+"Barlow Televue 3x",
+"ZWO ASI 676 MM LRGB",
+"Autostakkert + Astrosurface + PS"
+]
+},
+{
+"id": "261016-saturno-mono",
+"t": "Saturno Mono",
+"f": "2026-10-18",
+"c": "saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade Lightbridge 16″",
+"Barlow Televue 3x",
+"ZWO ASI 676 MM LRGB",
+"Autostakkert + Astrosurface + PS"
+]
+},
+{
+"id": "261016-saturno-color",
+"t": "Saturno Color",
+"f": "2026-10-18",
+"c": "saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade Lightbridge 16″",
+"Barlow Televue 3x",
+"ZWO ASI 676 MM LRGB",
+"Autostakkert + Astrosurface + PS"
+]
+},
+{
+"id": "v-260828-eclipse-lunar",
+"t": "Eclipse Lunar",
+"f": "2026-08-28",
+"c": "luna eclipse",
+"w": 640,
+"h": 480,
+"v": 1,
+"e": []
+},
+{
+"id": "260828-eclipse-lunar",
+"t": "Eclipse lunar",
+"f": "2026-08-28",
+"c": "luna eclipse",
+"w": 1920,
+"h": 1092,
+"e": []
+},
+{
+"id": "260812-eclipse-original",
+"t": "Eclipse original",
+"f": "2026-08-12",
+"c": "sol eclipse",
+"w": 1599,
+"h": 1194,
+"e": []
+},
+{
+"id": "260812-eclipse-exagerada",
+"t": "Eclipse exagerada",
+"f": "2026-08-12",
+"c": "sol eclipse",
+"w": 1599,
+"h": 1194,
+"e": []
+},
+{
+"id": "260812-eclipse-blanca",
+"t": "Eclipse Blanca",
+"f": "2026-08-12",
+"c": "sol eclipse",
+"w": 1599,
+"h": 1194,
+"e": []
+},
+{
+"id": "260812-eclipse-anochecer",
+"t": "Eclipse anochecer",
+"f": "2026-08-12",
+"c": "sol eclipse",
+"w": 1296,
+"h": 972,
+"e": []
+},
+{
+"id": "260720-saturno",
+"t": "Saturno",
+"f": "2026-07-20",
+"c": "saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade Lightbridge 16″",
+"Barlow Televue 3x",
+"ZWO ASI 676 MM LRGB",
+"Autostakkert + Astrosurface + PS"
+]
+},
+{
+"id": "260228-sol",
+"t": "Sol",
+"f": "2026-02-28",
+"c": "sol",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade Lightbridge 16″",
+"Baader Solar Continuum",
+"ZWO ASI 662 MC",
+"Autostakkert + Astrosurface + PS"
+]
+},
+{
+"id": "260220-jupiter-ii",
+"t": "Júpiter II",
+"f": "2026-02-20",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade Lightbridge 16″",
+"Barlow Televue 3x",
+"ZWO ASI 662 MC",
+"Autostakkert + Astrosurface + PS"
+]
+},
+{
+"id": "260220-jupiter",
+"t": "Júpiter",
+"f": "2026-02-20",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade Lightbridge 16″",
+"Barlow Televue 3x",
+"ZWO ASI 662 MC",
+"Autostakkert + Astrosurface + PS"
+]
+},
+{
+"id": "260219-jupiter-ii",
+"t": "Júpiter II",
+"f": "2026-02-19",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade Lightbridge 16″",
+"Barlow Televue 3x",
+"ZWO ASI 662 MC",
+"Autostakkert + Astrosurface + PS"
+]
+},
+{
+"id": "260219-jupiter",
+"t": "Júpiter",
+"f": "2026-02-19",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade Lightbridge 16″",
+"Barlow Televue 3x",
+"ZWO ASI 662 MC",
+"Autostakkert + Astrosurface + PS"
+]
+},
+{
+"id": "260214-jupiter-ii",
+"t": "Júpiter II",
+"f": "2026-02-14",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": []
+},
+{
+"id": "260214-jupiter",
+"t": "Júpiter",
+"f": "2026-02-14",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": []
+},
+{
+"id": "260106-jupiter",
+"t": "Júpiter",
+"f": "2026-01-06",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": []
+},
+{
+"id": "251109-jupiter-ii",
+"t": "Júpiter II",
+"f": "2025-11-09",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": []
+},
+{
+"id": "251109-jupiter",
+"t": "Júpiter",
+"f": "2025-11-09",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": []
+},
+{
+"id": "v-250914-jupiter",
+"t": "Júpiter",
+"f": "2025-09-14",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"v": 1,
+"e": []
+},
+{
+"id": "250914-jupiter",
+"t": "Júpiter",
+"f": "2025-09-14",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": []
+},
+{
+"id": "v-250823-sol",
+"t": "Sol 4191",
+"f": "2025-08-23",
+"c": "sol",
+"w": 1280,
+"h": 960,
+"v": 1,
+"e": []
+},
+{
+"id": "250809-sol",
+"t": "Sol",
+"f": "2025-08-09",
+"c": "sol",
+"w": 1280,
+"h": 960,
+"e": []
+},
+{
+"id": "250731-saturno",
+"t": "Saturno",
+"f": "2025-07-31",
+"c": "saturno",
+"w": 1280,
+"h": 960,
+"e": []
+},
+{
+"id": "240821-saturno-eclipse",
+"t": "Saturno Eclipse",
+"f": "2024-08-21",
+"c": "saturno luna eclipse",
+"w": 1280,
+"h": 960,
+"e": [
+"Lightbridge 16″",
+"Barlow Televue",
+"ZWO ASI 662 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "231216-jupiter",
+"t": "Júpiter",
+"f": "2023-12-16",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 662 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "231125-jupiter",
+"t": "Júpiter",
+"f": "2023-11-25",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 462 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "v-230924-jupiter",
+"t": "Júpiter",
+"f": "2023-09-24",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"v": 1,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 462 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "230913-urano",
+"t": "Urano",
+"f": "2023-09-24",
+"c": "urano",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 462 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "230913-jupiter-i",
+"t": "Júpiter I",
+"f": "2023-09-24",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 462 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "230203-marte",
+"t": "Marte",
+"f": "2023-02-03",
+"c": "marte",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 462 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "v-230103-jupiter",
+"t": "Júpiter",
+"f": "2023-01-03",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"v": 1,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 462 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "221224-marte",
+"t": "Marte",
+"f": "2022-12-24",
+"c": "marte",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 462 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "221126-marte",
+"t": "Marte",
+"f": "2022-11-25",
+"c": "marte",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 462 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "v-221002-jupiter-ii",
+"t": "Júpiter II",
+"f": "2022-10-02",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"v": 1,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 462 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "v-221002-jupiter",
+"t": "Júpiter",
+"f": "2022-10-02",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"v": 1,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 462 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "221002-jupiter-ii",
+"t": "Júpiter II",
+"f": "2022-10-02",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 462 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "221002-jupiter",
+"t": "Júpiter",
+"f": "2022-10-02",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 462 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220918-jupiter-ii",
+"t": "Júpiter II",
+"f": "2022-09-18",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220918-jupiter",
+"t": "Júpiter",
+"f": "2022-09-18",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220830-saturno-japeto",
+"t": "Saturno - Jápeto",
+"f": "2022-08-30",
+"c": "saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220830-jupiter",
+"t": "Júpiter",
+"f": "2022-08-30",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220822-saturno-6-satelites",
+"t": "Saturno 6 satélites",
+"f": "2022-08-22",
+"c": "saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220820-jupiter",
+"t": "Júpiter",
+"f": "2022-08-20",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220817-historia-astrofotografia",
+"t": "Historia astrofotografía",
+"f": "2022-08-17",
+"c": "jupiter saturno",
+"w": 1280,
+"h": 960,
+"e": []
+},
+{
+"id": "220815-saturno",
+"t": "Saturno",
+"f": "2022-08-15",
+"c": "saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220808-urano",
+"t": "Urano",
+"f": "2022-08-08",
+"c": "urano",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220808-saturno",
+"t": "Saturno",
+"f": "2022-08-08",
+"c": "saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220808-marte",
+"t": "Marte",
+"f": "2022-08-08",
+"c": "marte",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220808-jupiter-ii",
+"t": "Júpiter II",
+"f": "2022-08-08",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220808-jupiter",
+"t": "Júpiter",
+"f": "2022-08-08",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220808-comparacion",
+"t": "Comparación",
+"f": "2022-08-08",
+"c": "jupiter saturno marte urano",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220731-sol-as",
+"t": "Sol",
+"f": "2022-07-31",
+"c": "sol",
+"w": 1226,
+"h": 916,
+"e": [
+"Mak 180 + EQ5",
+"Solar Continuum",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "220730-pareja",
+"t": "Pareja",
+"f": "2022-07-30",
+"c": "jupiter saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 180 + EQ5",
+"Barlow Televue",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + PS"
+]
+},
+{
+"id": "220720-luna-copernicus",
+"t": "Luna Copernicus",
+"f": "2022-07-20",
+"c": "luna",
+"w": 1244,
+"h": 937,
+"e": []
+},
+{
+"id": "220720-luna",
+"t": "Luna",
+"f": "2022-07-20",
+"c": "luna",
+"w": 1271,
+"h": 913,
+"e": []
+},
+{
+"id": "211022-venus",
+"t": "Venus",
+"f": "2021-10-22",
+"c": "venus",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 127 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "211022-jupiter",
+"t": "Júpiter",
+"f": "2021-10-22",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 127 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "211022-saturno",
+"t": "Saturno",
+"f": "2021-10-21",
+"c": "saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 127 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "210912-jupiter-y-sus-satelites",
+"t": "Júpiter y sus satélites",
+"f": "2021-09-12",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 127 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "210831-saturno",
+"t": "Saturno",
+"f": "2021-08-31",
+"c": "saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 127 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "210830-jupiter-ii",
+"t": "Júpiter II",
+"f": "2021-08-30",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 127 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"Astrosurface + PS"
+]
+},
+{
+"id": "210830-jupiter",
+"t": "Júpiter",
+"f": "2021-08-30",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 127 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "v-210829-jupiter",
+"t": "Júpiter",
+"f": "2021-08-29",
+"c": "jupiter",
+"w": 1304,
+"h": 976,
+"v": 1,
+"e": [
+"Mak 127 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "210829-historia-astrofotografia",
+"t": "Historia astrofotografía",
+"f": "2021-08-29",
+"c": "jupiter saturno",
+"w": 1280,
+"h": 960,
+"e": []
+},
+{
+"id": "210823-jupiter",
+"t": "Júpiter",
+"f": "2021-08-23",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 127 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "210821-saturno",
+"t": "Saturno",
+"f": "2021-08-21",
+"c": "saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 127 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "210821-jupiter-eclipse-de-io",
+"t": "Júpiter Eclipse de Io",
+"f": "2021-08-21",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 127 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "210814-saturno",
+"t": "Saturno",
+"f": "2021-08-14",
+"c": "saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 127 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "210814-pareja",
+"t": "Pareja",
+"f": "2021-08-14",
+"c": "jupiter saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 127 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "210814-jupiter",
+"t": "Júpiter",
+"f": "2021-08-14",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Mak 127 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "201226-composicion",
+"t": "Composición",
+"f": "2020-12-26",
+"c": "saturno marte",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade ETX 125 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "201220-conjuncion",
+"t": "Conjunción",
+"f": "2020-12-20",
+"c": "jupiter saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade ETX 125 + AZ-GTi",
+"",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "201128-sun-094623-ph",
+"t": "Sol",
+"f": "2020-11-28",
+"c": "sol",
+"w": 1026,
+"h": 855,
+"e": [
+"Meade ETX 125 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "201118-mars-193109-ph",
+"t": "Marte",
+"f": "2020-11-18",
+"c": "marte",
+"w": 640,
+"h": 480,
+"e": [
+"Meade ETX 125 + AZ-GTi",
+"Barlow Televue x3",
+"ZWO ASI 224 MC",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "201110-sol-46-ph",
+"t": "Sol",
+"f": "2020-11-10",
+"c": "sol",
+"w": 2523,
+"h": 1870,
+"e": [
+"Meade ETX 125 + AZ-GTi",
+"Barlow Meade 2x",
+"Neximage 5 FP",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "200830-jupiter-00-12-ps",
+"t": "Júpiter",
+"f": "2020-08-30",
+"c": "jupiter",
+"w": 1684,
+"h": 1269,
+"e": [
+"Meade ETX 125 + AZ-GTi",
+"Barlow Meade 2x",
+"Neximage 5 FP",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "200825-marte-02-24",
+"t": "Marte",
+"f": "2020-08-25",
+"c": "marte",
+"w": 1296,
+"h": 972,
+"e": [
+"Meade ETX 125 + AZ-GTi",
+"Barlow Meade 2x",
+"Neximage 5 FP",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "200806-jupiter-ii-ia",
+"t": "Júpiter II",
+"f": "2020-08-06",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade ETX 125 + AZ-GTi",
+"Barlow Meade 2x",
+"Neximage 5 FP",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "190827-saturno",
+"t": "Saturno",
+"f": "2019-08-27",
+"c": "saturno",
+"w": 1920,
+"h": 1080,
+"e": [
+"Meade ETX 125 + AZ-GTi",
+"Barlow Meade 2x",
+"Neximage 5 FP",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "190807-progreso-mensual",
+"t": "Progreso mensual",
+"f": "2019-08-07",
+"c": "jupiter saturno",
+"w": 1920,
+"h": 1080,
+"e": [
+"Meade ETX 125",
+"Barlow Meade 2x",
+"Neximage 5 FP",
+"PIPP + Registax 6 + Photoshop"
+]
+},
+{
+"id": "190719-jupiter-saturno-pipp",
+"t": "Júpiter + Saturno",
+"f": "2019-07-19",
+"c": "jupiter saturno",
+"w": 1920,
+"h": 1080,
+"e": [
+"Meade ETX 125",
+"Barlow Meade 2x",
+"Neximage 5 FP",
+"PIPP + Registax 6 + Photoshop"
+]
+}
+]
