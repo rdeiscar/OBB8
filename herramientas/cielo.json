@@ -214,7 +214,12 @@
 "c": "jupiter",
 "w": 1280,
 "h": 960,
-"e": []
+"e": [
+"Meade Lightbridge 16″",
+"",
+"ZWO ASI 662 MC",
+""
+]
 },
 {
 "id": "251109-jupiter",
@@ -223,7 +228,12 @@
 "c": "jupiter",
 "w": 1280,
 "h": 960,
-"e": []
+"e": [
+"Meade Lightbridge 16″",
+"",
+"ZWO ASI 662 MC",
+""
+]
 },
 {
 "id": "v-250914-jupiter",
@@ -233,7 +243,12 @@
 "w": 1280,
 "h": 960,
 "v": 1,
-"e": []
+"e": [
+"Meade Lightbridge 16″",
+"",
+"ZWO ASI 662 MC",
+""
+]
 },
 {
 "id": "250914-jupiter",
@@ -242,7 +257,12 @@
 "c": "jupiter",
 "w": 1280,
 "h": 960,
-"e": []
+"e": [
+"Meade Lightbridge 16″",
+"",
+"ZWO ASI 662 MC",
+""
+]
 },
 {
 "id": "v-250823-sol",
@@ -252,7 +272,12 @@
 "w": 1280,
 "h": 960,
 "v": 1,
-"e": []
+"e": [
+"Meade Lightbridge 16″",
+"",
+"ZWO ASI 662 MC",
+""
+]
 },
 {
 "id": "250809-sol",
@@ -261,7 +286,12 @@
 "c": "sol",
 "w": 1280,
 "h": 960,
-"e": []
+"e": [
+"Meade Lightbridge 16″",
+"",
+"ZWO ASI 662 MC",
+""
+]
 },
 {
 "id": "250731-saturno",
@@ -270,7 +300,12 @@
 "c": "saturno",
 "w": 1280,
 "h": 960,
-"e": []
+"e": [
+"Meade Lightbridge 16″",
+"",
+"ZWO ASI 662 MC",
+""
+]
 },
 {
 "id": "240821-saturno-eclipse",

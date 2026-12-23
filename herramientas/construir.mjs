@@ -29,7 +29,7 @@ const anios=[2022,2023,2024,2025].map(a=>`<span style="left:${((dia('01/01/'+a)-
 const puntos=[...new Set(caps.map(c=>((dia(c.split(':')[0])-T0)/(T1-T0)*100).toFixed(2)))].map(x=>`<b style="left:${x}%"></b>`).join('')
 
 // --- 1993 → 2026 (rótulos tomados de sus propias fotos)
-const HIST=[['1993','Refractor Allstar 700mm + lápiz y papel'],['2019','Meade ETX125 · NextImage 5'],['2020','Meade ETX125 · NextImage 5'],['2021','Mak 127 · ZWO ASI 224'],['2022','Mak 180 · ZWO ASI 224'],['2025','Observatorio BB8'],['2026','Meade Lightbridge 16″ · ZWO ASI 662 MC · 676 MM']]
+const HIST=[['1993','Refractor Allstar 700mm + lápiz y papel'],['2019','Meade ETX125 · NextImage 5'],['2020','Meade ETX125 · NextImage 5'],['2021','Mak 127 · ZWO ASI 224'],['2022','Mak 180 · ZWO ASI 224'],['2025','Meade Lightbridge 16″ · ZWO ASI 662 MC'],['2026','Meade Lightbridge 16″ · ZWO ASI 662 MC · 676 MM']]
 const pila=(x,n)=>HIST.map(([a],i)=>`<button class="${i?'':'on'}" data-astro="${album.findIndex(o=>o.id===ORI[x][i])}" aria-label="${n}, ${a}: ver foto original"><img src="img/cielo/h-${x}-${a}.webp" alt="" class="${i?'':'papel'}" loading="lazy" decoding="async"><span>${i<3?'':fch(album.find(o=>o.id===ORI[x][i]).f)+' · '}Ver original</span></button>`).join('')
 
 const de_=id=>{const i=album.findIndex(a=>a.id===id); if(i<0) throw Error('álbum: '+id); return i}
