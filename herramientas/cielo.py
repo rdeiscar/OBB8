@@ -99,8 +99,8 @@ eq('220808-comparacion 220808-jupiter 220808-jupiter-ii 220808-marte 220808-satu
 eq('221002-jupiter 221002-jupiter-ii 221126-marte 221224-marte 230203-marte 230913-jupiter-i 230913-urano 231125-jupiter v-221002-jupiter v-221002-jupiter-ii v-230103-jupiter v-230924-jupiter',M180,'ZWO ASI 462 MC','Barlow Televue',AS)
 eq('231216-jupiter',M180,'ZWO ASI 662 MC','Barlow Televue',AS)
 eq('240821-saturno-eclipse','Lightbridge 16″','ZWO ASI 662 MC','Barlow Televue',AS)
-# 2025: sin rótulo en la foto; equipo confirmado por Rubén
-eq('250731-saturno 250809-sol v-250823-sol 250914-jupiter v-250914-jupiter 251109-jupiter 251109-jupiter-ii',LB,'ZWO ASI 662 MC','','')
+# Sin rótulo en la foto; equipo confirmado por Rubén. Eclipses, Luna de 2022 e «Historia»: decidió no ponerlo.
+eq('250731-saturno 250809-sol v-250823-sol 250914-jupiter v-250914-jupiter 251109-jupiter 251109-jupiter-ii 260106-jupiter 260214-jupiter 260214-jupiter-ii',LB,'ZWO ASI 662 MC','','')
 eq('260219-jupiter 260219-jupiter-ii 260220-jupiter 260220-jupiter-ii',LB,'ZWO ASI 662 MC','Barlow Televue 3x',AK)
 eq('260228-sol',LB,'ZWO ASI 662 MC','Baader Solar Continuum',AK)
 eq('260720-saturno 261016-saturno-color 261016-saturno-mono 261101-jupiter',LB,'ZWO ASI 676 MM LRGB','Barlow Televue 3x',AK)
