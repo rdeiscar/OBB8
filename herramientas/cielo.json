@@ -1,5 +1,61 @@
 [
 {
+"id": "261230-marte",
+"t": "Marte",
+"f": "2026-12-30",
+"c": "marte",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade Lightbridge 16″",
+"Barlow Televue 3x",
+"ZWO ASI 662 MC",
+"Autostakkert + Astrosurface + PS"
+]
+},
+{
+"id": "261230-jupiter",
+"t": "Júpiter",
+"f": "2026-12-30",
+"c": "jupiter",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade Lightbridge 16″",
+"Barlow Televue 3x",
+"ZWO ASI 662 MC",
+"Autostakkert + Astrosurface + PS"
+]
+},
+{
+"id": "261230-composicion",
+"t": "Composición",
+"f": "2026-12-30",
+"c": "jupiter saturno marte",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade Lightbridge 16″",
+"Barlow Televue 3x",
+"ZWO ASI 662 MC y 676 MM",
+"Autostakkert + Astrosurface + PS"
+]
+},
+{
+"id": "261229-saturno",
+"t": "Saturno",
+"f": "2026-12-29",
+"c": "saturno",
+"w": 1280,
+"h": 960,
+"e": [
+"Meade Lightbridge 16″",
+"Barlow Televue 3x",
+"ZWO ASI 676 MM LRGB",
+"Autostakkert + Astrosurface + PS"
+]
+},
+{
 "id": "261101-jupiter",
 "t": "Júpiter",
 "f": "2026-11-01",

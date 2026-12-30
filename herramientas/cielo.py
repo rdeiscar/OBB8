@@ -79,7 +79,11 @@ T='''190719 Jupiter + Saturno PIPP.jpg|Júpiter + Saturno|2019-07-19|jupiter sat
 260828 Eclipse lunar.jpg|Eclipse lunar|2026-08-28|luna eclipse|c
 261016 Saturno Color.jpg|Saturno Color|2026-10-18|saturno|p
 261016 Saturno Mono.jpg|Saturno Mono|2026-10-18|saturno|p
-261101 Júpiter.jpg|Júpiter|2026-11-01|jupiter|p'''
+261101 Júpiter.jpg|Júpiter|2026-11-01|jupiter|p
+261229 Saturno.jpg|Saturno|2026-12-29|saturno|p
+261230 Composición.jpg|Composición|2026-12-30|jupiter saturno marte|e
+261230 Júpiter.jpg|Júpiter|2026-12-30|jupiter|p
+261230 Marte.jpg|Marte|2026-12-30|marte|p'''
 V=[('210829-jupiter','Júpiter','2021-08-29','jupiter'),('221002-jupiter','Júpiter','2022-10-02','jupiter'),('221002-jupiter-ii','Júpiter II','2022-10-02','jupiter'),('230103-jupiter','Júpiter','2023-01-03','jupiter'),('230924-jupiter','Júpiter','2023-09-24','jupiter'),('250823-sol','Sol 4191','2025-08-23','sol'),('250914-jupiter','Júpiter','2025-09-14','jupiter'),('260828-eclipse-lunar','Eclipse Lunar','2026-08-28','luna eclipse')]
 # Equipo, leído del rótulo de cada foto. Las que no lo llevan rotulado no aparecen aquí: solo muestran la fecha.
 PRP='PIPP + Registax 6 + Photoshop'; AS='Astrosurface + PS'; AK='Autostakkert + Astrosurface + PS'
@@ -102,8 +106,10 @@ eq('240821-saturno-eclipse','Lightbridge 16″','ZWO ASI 662 MC','Barlow Televue
 # Sin rótulo en la foto; equipo confirmado por Rubén. Eclipses, Luna de 2022 e «Historia»: decidió no ponerlo.
 eq('250731-saturno 250809-sol v-250823-sol 250914-jupiter v-250914-jupiter 251109-jupiter 251109-jupiter-ii 260106-jupiter 260214-jupiter 260214-jupiter-ii',LB,'ZWO ASI 662 MC','','')
 eq('260219-jupiter 260219-jupiter-ii 260220-jupiter 260220-jupiter-ii',LB,'ZWO ASI 662 MC','Barlow Televue 3x',AK)
+eq('261230-jupiter 261230-marte',LB,'ZWO ASI 662 MC','Barlow Televue 3x',AK)
+eq('261230-composicion',LB,'ZWO ASI 662 MC y 676 MM','Barlow Televue 3x',AK)
 eq('260228-sol',LB,'ZWO ASI 662 MC','Baader Solar Continuum',AK)
-eq('260720-saturno 261016-saturno-color 261016-saturno-mono 261101-jupiter',LB,'ZWO ASI 676 MM LRGB','Barlow Televue 3x',AK)
+eq('260720-saturno 261016-saturno-color 261016-saturno-mono 261101-jupiter 261229-saturno',LB,'ZWO ASI 676 MM LRGB','Barlow Televue 3x',AK)
 slug=lambda s:re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',os.path.splitext(s)[0]).encode('ascii','ignore').decode().lower()).strip('-')
 def blob(a):
     """centro y tamaño del astro más grande, ignorando los rótulos rojos y el logotipo"""
@@ -130,8 +136,8 @@ def go(l):
     a=np.array(im)
     if s=='201110-sol-46-ph': a=a[:1420]
     if s=='240821-saturno-eclipse': a=a[:600,240:840]
-    # en estas dos el astro más grande es un recuadro (referencia de Stellarium, ampliación): se usa la foto del centro
-    if s in ('220808-marte','220808-saturno'): a=a[300:600,380:900]
+    # en estas tres el astro más grande es un recuadro (referencia de Stellarium, ampliación): se usa la foto del centro
+    if s in ('220808-marte','220808-saturno','261230-marte'): a=a[300:600,380:900]
     thumb(a,mode).save(f'{D}/img/cielo-t/{s}.webp','WEBP',quality=82,method=5)
     return dict(id=s,t=t,f=d,c=c,w=im.width,h=im.height)
 def govid(v):
